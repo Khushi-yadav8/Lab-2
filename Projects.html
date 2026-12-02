@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>*{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .nav{
+            text-decoration: none;
+            color: rgb(220, 226, 242);
+            margin-left: 20px;
+        }
+        #main{padding:60px;}
+        #navbar{
+            display: flex;
+            justify-content: space-between;
+            background:linear-gradient(to right,rgb(11, 9, 105), rgb(38, 36, 167),   rgb(45, 42, 223)); border-bottom: 2px solid rgb(11, 9, 105);box-shadow: 0px 4px 7px rgb(11, 9, 105);
+            color: rgb(155, 180, 246);
+            padding: 20px 60px;
+            position: sticky;
+            top: 0;
+            flex-wrap: wrap;
+            z-index: 80;
+        }
+        #main{display: flex;justify-content: space-between; padding:0px 60px;margin-bottom: 100px;}
+      .in{background-color: aliceblue;border-radius: 8px;
+            padding: 20px 20px;box-shadow: 10px 10px 7px rgb(31, 30, 129);margin-right: 35px;width:100%;}
+        #round{
+            background-color:    #2f2cc4;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 15px;
+            box-shadow: 4px 4px 8px rgb(68, 66, 223);
+        }
+/* MOBILE RESPONSIVENESS */        
+@media (max-width: 600px) {
+    #navbar { flex-direction: column; align-items: center; gap: 15px; padding: 18px 15px;}
+    .nav {margin: 5px 8px; display: inline-block; font-size: 14px;}
+    #main { flex-direction: column; padding: 0px 20px; gap: 25px; margin-bottom: 50px; }
+    .in {  width: 100%;  padding: 18px;margin: 0;}
+    #round {padding: 8px 16px;font-size: 14px;}
+ #round:hover {   transform: none;
+ }}
+        </style>
+</head>
+<body>
+      <div id="navbar">
+        <div>
+            Portfolio
+        </div>
+        <div >
+            <a href="index.html" class="nav">Home</a>
+            <a href="About.html" class="nav">About</a>
+            <a href="Projects.html" class="nav">Projects</a>
+            <a href="Skills.html" class="nav">Skills</a>
+            <a href="Contact.html" class="nav">Contact</a>
+        </div>
+    </div>
+    <br>
+        <div style="padding: 30px 60px;">
+        <h1 >My Projects 💻</h1>
+        <br>
+        <p>Every project is a new opportunity to learn.</p>
+        </div>
+    <div id="main">
+       <div class="in">
+        <h2>🌐 Project 1</h2>
+        <br>
+        <h3>Personal Website</h3>
+        <br>
+        <p>A personal website to introduce myself, share my interests, and display my work.</p>
+        <div id="round">HTML, CSS</div>
+       </div>
+       <div class="in">
+        <h2>💻 Project 2 </h2>
+        <br>
+        <h3>Tech Fest website</h3>
+        <br>
+        <p>A website for the annual tech fest, showcasing events, speakers, and registration details.</p>
+        <div id="round">HTML, CSS</div>
+       </div>
+       <div class="in">
+        <h2>📱 Project 3</h2>
+        <br>
+        <h3>Calculator</h3>
+        <br>
+        <p>A simple calculator application to perform basic arithmetic operations.</p>
+        <div id="round">PYTHON</div>
+       </div>
+    </div>
+
+
+    <footer style="background-color: rgb(2, 14, 75);padding: 30px 60px; display: flex;justify-content: space-between;color:white">
+       <div> <h2>Khushi.dev</h2>
+        Turning ideas into reality
+      </div>
+      <div >Made with ❤️ using HTML & CSS | © 2026</div>
+      <a href="#home" style="text-decoration: none;color: aqua;">Back to Top</a>
+    </footer>
+</body>
+</html>

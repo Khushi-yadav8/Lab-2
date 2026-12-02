@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .nav{
+            text-decoration: none;
+            color: rgb(220, 226, 242);
+            margin-left: 20px;
+        }
+        #navbar{
+            display: flex;
+            justify-content: space-between;
+         background:linear-gradient(to right,rgb(11, 9, 105), rgb(38, 36, 167),   rgb(45, 42, 223)); border-bottom: 2px solid rgb(11, 9, 105);box-shadow: 0px 4px 7px rgb(11, 9, 105);
+            color: rgb(155, 180, 246);
+            padding: 20px 60px;
+            position: sticky;
+            top: 0;
+            flex-wrap: wrap;
+            z-index: 80;
+        }
+       button{padding:10px;background-color: rgb(241, 203, 122);border: none;border-radius: 8px;cursor: pointer;box-shadow: 4px 4px 7px rgb(158, 116, 25);transition: 0.3s;}
+       button:hover{background-color: rgb(244, 177, 31);transform: scale(1.1);}
+        #main{display: flex;justify-content: space-between;padding:30px 60px;}
+        .in{background-color: aliceblue;border-radius: 8px;padding: 24px;margin:20px;box-shadow: 10px 10px 7px rgb(31, 30, 129);width:100%;height: 100%;}
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    /* NAVBAR */
+    #navbar {
+        flex-direction: column;align-items: center;gap: 15px;padding: 18px 15px;}
+    .nav {margin: 5px 8px;display: inline-block;font-size: 14px;}
+    #hero {flex-direction: column; text-align: center;padding: 35px 20px;gap: 25px; }
+    img {width: 150px; height: 150px;}
+    #main {padding: 30px 20px; }
+    #box { grid-template-columns: 1fr; gap: 20px;}
+    .in {padding: 18px;margin: 0;}
+    button:hover {transform: none;}
+}
+        
+    </style>
+</head>
+<body>
+     <div id="navbar">
+        <div>
+            Portfolio
+        </div>
+        <div >
+            <a href="index.html" class="nav">Home</a>
+            <a href="About.html" class="nav">About</a>
+            <a href="Projects.html" class="nav">Projects</a>
+            <a href="Skills.html" class="nav">Skills</a>
+            <a href="Contact.html" class="nav">Contact</a>
+        </div>
+    </div>
+    <div id="main">
+    <div >
+        <h1>About Me 👋</h1>
+        <p>Hello! I'm Khushi, a passionate computer science student with a keen interest in technology and innovation. </p>
+        <br>
+        <h2>My Story</h2>
+        <p>My interest in technology was not that much in the beginning, from childhood I was interested in theorotical sciences later maths also caught my attention, but as I started exploring different domains, I realized how fascinating it is to create something from scratch, to create what I imagine that is computer science is also fascinating. </p>
+        <br>
+        <p>So I had to choose between theoritical sciences and computer science, and I chose computer science. 
+        </p>
+        <br>
+        <h2>My Hobbies</h2>
+        <p>📚 Reading Books</p>
+        <p>🎨 Drawing and designing</p>
+        <p>🎮 Playing Games</p>
+        <p>🧩 Solving Puzzles</p>
+        <p>🍴 Cooking</p>
+        <br>
+        <a href="Skills.html"><button>Explore my Skills</button></a>
+    </div>
+    <div class="in">
+       <h3>Quick Facts</h3>
+       <br>
+       <p>🎓 Education: B.Tech CSE(AI/ML)</p>
+       <p>📌 Year: 1st</p>
+       <p>📍 City: Gurugram</p>
+       <p>💡 Interest: Technology</p>
+        <p>🚀 Dream: Build an app </p>
+         <p>🌱 Currently: Learning CSS, HTML and Python</p>
+    </div>
+    </div>
+
+   <footer style="background-color: rgb(2, 14, 75);padding: 30px 60px; display: flex;justify-content: space-between;color:white">
+       <div> <h2>Khushi.dev</h2>
+        Turning ideas into reality
+      </div>
+      <div >Made with ❤️ using HTML & CSS | © 2026</div>
+      <a href="#home" style="text-decoration: none;color: aqua;">Back to Top</a>
+    </footer>
+</body>
+</html>

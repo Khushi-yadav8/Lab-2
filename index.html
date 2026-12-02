@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .nav{
+            text-decoration: none;
+            color: rgb(220, 226, 242);
+            margin-left: 20px;
+        }
+        #navbar{
+            display: flex;
+            justify-content: space-between;
+            background:linear-gradient(to right,rgb(11, 9, 105), rgb(38, 36, 167),   rgb(45, 42, 223)); border-bottom: 2px solid rgb(11, 9, 105);box-shadow: 0px 4px 7px rgb(11, 9, 105);
+            color: rgb(155, 180, 246);
+            padding: 20px 60px;
+            position: sticky;
+            top: 0;
+            flex-wrap: wrap;
+            z-index: 80;
+        }
+        #hero{
+            display: flex;
+            justify-content: space-between;
+            padding: 60px 60px;
+           background:linear-gradient(to right,rgb(11, 9, 105), rgb(38, 36, 167),   rgb(45, 42, 223));
+            color: white;  
+        }
+        button{padding:10px;background-color: rgb(241, 203, 122);border: none;border-radius: 8px;cursor: pointer;box-shadow: 4px 4px 7px rgb(158, 116, 25);transition: 0.3s;}
+        button:hover{background-color: rgb(244, 177, 31);transform: scale(1.1);}
+        img{width: 200px;height: 200px;border-radius: 500px;}
+        #main{padding: 40px 60px;}
+        #box{display: grid;grid-template-columns:auto auto auto;gap: 25px;margin-top: 20px;}
+        .in{background-color: aliceblue;border-radius: 8px;
+            padding: 20px 20px;box-shadow: 10px 10px 7px rgb(31, 30, 129);margin-right: 35px;width:100%;}
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    /* NAVBAR */
+    #navbar {
+        flex-direction: column;align-items: center;gap: 15px;padding: 18px 15px;}
+    .nav {margin: 5px 8px;display: inline-block;font-size: 14px;}
+    #hero {flex-direction: column; text-align: center;padding: 35px 20px;gap: 25px; }
+    img {width: 150px; height: 150px;}
+    #main {padding: 30px 20px; }
+    #box { grid-template-columns: 1fr; gap: 20px;}
+    .in {padding: 18px;margin: 0;}
+    button:hover {transform: none;}
+}
+        
+    </style>
+</head>
+<body>
+    <div id="navbar">
+        <div>
+            Portfolio
+        </div>
+        <div >
+            <a href="index.html" class="nav">Home</a>
+            <a href="About.html" class="nav">About</a>
+            <a href="Projects.html" class="nav">Projects</a>
+            <a href="Skills.html" class="nav">Skills</a>
+            <a href="Contact.html" class="nav">Contact</a>
+        </div>
+    </div>
+    <div id="hero">
+        <div id="home">
+            <h3>Hello, Everyone</h3>
+            <br>
+            <h1 style="color: rgb(241, 203, 122);font-size: 50px;">I'm Khushi,</h1>
+            <h1 style="color: rgb(241, 203, 122);font-size: 50px;">A Student Developer</h1>
+            <br>
+            <h4>I love coding, designing websites, exploring technology, and turning creative ideas into real projects.</h4>
+            <br>
+            <a href="Projects.html" style="color: black;"><button><strong>View my projects</strong></button></a>
+            <a href="About.html" style="color: black;"><button style="background-color: white;margin-left: 15px;box-shadow: 4px 4px 7px rgb(185, 184, 184);"><strong>About me</strong></button></a>
+        </div>
+        <div>
+            <img src="https://th.bing.com/th/id/OIP.yLuPe60IeF7WmcWZAA6TCQHaHa?w=204&h=204&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+         </div>
+               
+    </div >
+    <div id="main">
+        <h1 style="color: rgb(9, 1, 94);">Welcome to my Portfolio</h1>
+        <br>
+    <p>Here's the little look on what I learn and create</p>
+    <div id="box">
+        <div class="in"><h1>🎓</h1>
+            <br>
+            <h4>My Story</h4>
+            <br>
+            <p>Discover my interests, education and goal</p>
+            <br>
+            <a href=About.html><button>Know me</button></a>
+        </div>
+        <div class="in"><h1>🎨</h1>
+            <br>
+            <h4>My Works</h4>
+            <br>
+            <p>Explore websites, games, and creative projects.</p>
+            <br>
+            <a href="Projects.html"><button>Explore</button></a>
+        </div>
+        <div class="in"><h1>🏆</h1>
+            <br>
+            <h4>My Achievements</h4>
+            <br>
+            <p>See my learning milestones and accomplishments.</p>
+            <br>
+            <a href="Acheivements.html"><button>View</button></a>
+        </div>
+    </div>
+    </div>
+    <footer style="background-color: rgb(2, 14, 75);padding: 30px 60px; display: flex;justify-content: space-between;color:white">
+       <div> <h2>Khushi.dev</h2>
+        Turning ideas into reality
+      </div>
+      <div >Made with ❤️ using HTML & CSS | © 2026</div>
+      <a href="#home" style="text-decoration: none;color: aqua;">Back to Top</a>
+    </footer>
+</body>
+</html>

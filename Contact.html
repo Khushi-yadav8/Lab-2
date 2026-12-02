@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>*{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .nav{
+            text-decoration: none;
+            color: rgb(220, 226, 242);
+            margin-left: 20px;
+        }
+        #main{padding:60px;}
+        #navbar{
+            display: flex;
+            justify-content: space-between;
+            background:linear-gradient(to right,rgb(11, 9, 105), rgb(38, 36, 167),   rgb(45, 42, 223)); border-bottom: 2px solid rgb(11, 9, 105);box-shadow: 0px 4px 7px rgb(11, 9, 105);
+            color: rgb(155, 180, 246);
+            padding: 20px 60px;
+            position: sticky;
+            top: 0;
+            flex-wrap: wrap;
+            z-index: 80;
+        }
+        button{padding:10px;background-color: rgb(241, 203, 122);border: none;border-radius: 8px;cursor: pointer;box-shadow: 4px 4px 7px rgb(158, 116, 25);transition: 0.3s;}
+        button:hover{background-color: rgb(244, 177, 31);transform: scale(1.1);}
+        form{background-color: aliceblue;border-radius: 8px;padding: 20px;margin-top: 25px;box-shadow: 10px 10px 7px rgb(31, 30, 129);}
+        /* MOBILE RESPONSIVENESS */
+   @media (max-width: 600px) {
+
+    /* NAVBAR */
+    #navbar {
+        flex-direction: column;align-items: center;gap: 15px;padding: 18px 15px;}
+    .nav {margin: 5px 8px;display: inline-block;font-size: 14px;}
+    #hero {flex-direction: column; text-align: center;padding: 35px 20px;gap: 25px; }
+    img {width: 150px; height: 150px;}
+    #main {padding: 30px 20px; }
+    #box { grid-template-columns: 1fr; gap: 20px;}
+    .in {padding: 18px;margin: 0;}
+    button:hover {transform: none;}
+}
+        
+        </style>
+</head>
+<body>
+      <div id="navbar">
+        <div>
+            Portfolio
+        </div>
+        <div >
+            <a href="index.html" class="nav">Home</a>
+            <a href="About.html" class="nav">About</a>
+            <a href="Projects.html" class="nav">Projects</a>
+            <a href="Skills.html" class="nav">Skills</a>
+            <a href="Contact.html" class="nav">Contact</a>
+        </div>
+    </div>
+    <br>
+        <div style="padding: 30px 60px;">
+        <h1 >Let's Connect! ✉️</h1>
+        <br>
+        <p>Have an idea or want to talk about technology? Say hello!</p>
+        <br>
+        <p>💡 Open to creative project ideas</p>
+        <p> ✉️khky0808@gmail.com</p>
+        <br>
+        <p>I enjoy meeting people who love learning, building, and sharing ideas.</p>
+
+        <form>
+            <h2>Send a Message</h2>
+            <br>
+            <label for="name">Name:</label>
+            <br>
+            <input type="text" placeholder="Enter your name" for="name" id="name" style="width: 100%;height: 40px;padding:8px;">
+            <br><br>
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" placeholder="Enter your email" for="email" id="email" style="width: 100%;height: 40px;padding:8px;">
+            <br><br>
+            <label for="message">Message:</label>
+            <br>
+            <textarea placeholder="Enter your message" for="message" id="message" style="width: 100%;height: 100px;padding:8px;"></textarea>
+            <br><br>
+            <button type="submit">Send Message</button>
+        </form>
+        </div>
+
+ <footer style="background-color: rgb(2, 14, 75);padding: 30px 60px; display: flex;justify-content: space-between;color:white">
+       <div> <h2>Khushi.dev</h2>
+        Turning ideas into reality
+      </div>
+      <div >Made with ❤️ using HTML & CSS | © 2026</div>
+      <a href="#home" style="text-decoration: none;color: aqua;">Back to Top</a>
+    </footer>
+</body>
+</html>
